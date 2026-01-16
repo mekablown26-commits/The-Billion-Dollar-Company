@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #0a0a0a;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* LIVE BACKGROUND */
+.background {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    animation: move 10s infinite alternate;
+    z-index: -1;
+}
+
+@keyframes move {
+    0% { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(45deg); }
+}
+
+.app {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.tagline {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-top: 5px;
+}
+
+.sub {
+    font-size: 12px;
+    letter-spacing: 1px;
+    opacity: 0.6;
+}
+
+
+.input-section {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    background: gold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(15, 1fr);
+    gap: 6px;
+}
+
+.day {
+    background: rgba(255,255,255,0.1);
+    padding: 8px;
+    text-align: center;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.day.active {
+    background: gold;
+    color: black;
+    font-weight: bold;
+}
+
+.checkpoint {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 18px;
+    color: gold;
+}
